@@ -1321,6 +1321,8 @@ code { background: var(--crema-2); padding: .05em .45em; border-radius: 4px; fon
   margin: 0 0 .8rem;
 }
 .event-next__text { max-width: 54ch; margin: 0 auto 1.7rem; color: var(--texto-1); }
+.event-next__text p { margin: 0 0 .8em; }
+.event-next__text p:last-child { margin-bottom: 0; }
 .event-next__actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
 
 /* --- Próximo evento con cartel --- */

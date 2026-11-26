@@ -211,15 +211,27 @@ const I18N = {
   "events.intro":     { es: "Cada cierto tiempo abrimos la casa para catas, talleres y experiencias sensoriales alrededor del té y el café.", en: "Every so often we open the house for tastings, workshops and sensory experiences around tea and coffee." },
   "events.upcoming":  { es: "Próximo evento", en: "Next event" },
   "events.poster":    { es: "Ver el cartel completo", en: "See the full poster" },
-  "events.twoNews":   { es: "Dos noticias de la casa este noviembre: nuestra fundadora en la revista <em>Mujeresaladas</em> y nuestro emblema rumbo a la Baja 1000.", en: "Two pieces of house news this November: our founder in <em>Mujeresaladas</em> magazine, and our emblem on its way to the Baja 1000." },
-  "events.tablist":   { es: "Las dos noticias de noviembre", en: "This November’s two news items" },
+  "events.lead":      { es: "Este diciembre te esperamos en nuestra <em>Cata de Navidad</em>, y seguimos celebrando la columna de nuestra fundadora en la revista <em>Mujeresaladas</em>.", en: "This December we look forward to seeing you at our <em>Christmas Tasting</em>, and we’re still celebrating our founder’s column in <em>Mujeresaladas</em> magazine." },
+  "events.tablist":   { es: "Los dos anuncios de diciembre", en: "This December’s two announcements" },
   "ev.next.dateLabel":{ es: "Fecha", en: "Date" },
   "ev.next.timeLabel":{ es: "Hora", en: "Time" },
   "ev.next.priceLabel":{ es: "Costo", en: "Price" },
   "ev.next.cta":      { es: "Apartar mi lugar", en: "Reserve my spot" },
   "ev.next.limited":  { es: "Cupo limitado · previa reservación", en: "Limited seats · by reservation" },
 
-  // Noticia 1: la columna de Graciela en la revista Mujeresaladas (nov. 2026)
+  // Anuncio 1: Cata de Navidad (8 de diciembre de 2026)
+  "ev.xmas.tab":      { es: "8 dic · Cata", en: "Dec 8 · Tasting" },
+  "ev.xmas.kicker":   { es: "Una Navidad para saborear", en: "A Christmas to savor" },
+  "ev.xmas.title":    { es: "Cata de Navidad", en: "Christmas Tasting" },
+  "ev.xmas.text":     {
+    es: "<p>¡Vive la Navidad en REVU 1910! Los Cascanueces te dan la bienvenida, los adornos navideños, el aroma de los postres recién horneados y, por supuesto, una buena taza de té.</p><p>Una selección de tés cuidadosamente elegidos acompañará una deliciosa variedad de repostería artesanal preparada en REVU 1910.</p><p>Una experiencia sensorial donde cada taza encuentra su compañero perfecto entre los dulces aromas y sabores de la Navidad.</p>",
+    en: "<p>Celebrate Christmas at REVU 1910! The Nutcrackers welcome you, along with the holiday decorations, the scent of freshly baked desserts and, of course, a good cup of tea.</p><p>A carefully chosen selection of teas will be paired with a delightful variety of artisan pastries made at REVU 1910.</p><p>A sensory experience where every cup finds its perfect match among the sweet aromas and flavors of Christmas.</p>",
+  },
+  "ev.xmas.date":     { es: "Martes 8 de diciembre de 2026", en: "Tuesday, December 8, 2026" },
+  "ev.xmas.price":    { es: "$450 por persona", en: "$450 per person" },
+  "ev.xmas.alt":      { es: "Cartel de la Cata de Té de Navidad de REVU 1910: martes 8 de diciembre de 2026 a las 5:00 PM, $450 por persona", en: "Poster for REVU 1910’s Christmas Tea Tasting: Tuesday, December 8, 2026 at 5:00 PM, $450 per person" },
+
+  // Anuncio 2: la columna de Graciela en la revista Mujeresaladas (nov. 2026)
   "ev.press.tab":       { es: "En la prensa", en: "In the press" },
   "ev.press.kicker":    { es: "En la prensa · Mujeresaladas n.º 32", en: "In the press · Mujeresaladas No. 32" },
   "ev.press.title":     { es: "La primera Casa de Té de La Paz, en la revista Mujeresaladas", en: "La Paz’s first Tea House, featured in Mujeresaladas magazine" },
@@ -237,29 +249,15 @@ const I18N = {
   "ev.press.thumb2":    { es: "Segunda parte", en: "Part two" },
   "ev.press.thumb2Alt": { es: "Doble página con la preparación, la nota de cata y la semblanza de la autora.", en: "Spread with the preparation, the tasting notes and the author’s bio." },
 
-  // Noticia 2: Don Black Racing #755 en la SCORE Baja 1000 (13 de nov. de 2026)
-  "ev.db.tab":          { es: "Baja 1000", en: "Baja 1000" },
-  "ev.db.kicker":       { es: "Orgullo paceño · SCORE Baja 1000", en: "La Paz pride · SCORE Baja 1000" },
-  "ev.db.title":        { es: "Don Black Racing #755 lleva nuestro emblema a la Baja 1000", en: "Don Black Racing #755 carries our emblem to the Baja 1000" },
-  "ev.db.text":         { es: "REVU 1910 apoya a Don Black Racing, el equipo de La Paz que corre la 59.ª edición de la SCORE Baja 1000 «Cabo to Cabo» en la Clase 7SX, la de camionetas de producción modificadas. Tras la revisión mecánica y la contingencia en San José del Cabo, recibe el banderazo de salida el viernes 13 de noviembre.", en: "REVU 1910 supports Don Black Racing, the La Paz team racing the 59th SCORE Baja 1000 “Cabo to Cabo” in Class 7SX, for modified production trucks. After tech inspection and contingency in San José del Cabo, it takes the green flag on Friday, November 13." },
-  "ev.db.classLabel":   { es: "Clase", en: "Class" },
-  "ev.db.startLabel":   { es: "Salida", en: "Start" },
-  "ev.db.start":        { es: "Vie. 13 de nov. · 9:00 AM", en: "Fri, Nov 13 · 9:00 AM" },
-  "ev.db.limitLabel":   { es: "Tiempo límite", en: "Time limit" },
-  "ev.db.limit":        { es: "40 horas", en: "40 hours" },
-  "ev.db.foot":         { es: "¡Mucho éxito, equipo! Los esperamos en la meta.", en: "Best of luck, team! See you at the finish line." },
-  "ev.db.alt":          { es: "Costado de la camioneta de Don Black Racing: el emblema dorado de REVU 1910 junto al logotipo del equipo", en: "Side of the Don Black Racing truck: the golden REVU 1910 emblem next to the team logo" },
-  "ev.db.open":         { es: "Abrir completa la foto del emblema de REVU 1910 en la camioneta", en: "Open the full photo of the REVU 1910 emblem on the truck" },
-  "ev.db.thumb1":       { es: "De perfil", en: "Side view" },
-  "ev.db.thumb1Alt":    { es: "La camioneta #755 de Don Black Racing vista de costado.", en: "Don Black Racing’s #755 truck seen from the side." },
-  "ev.db.thumb2":       { es: "De frente", en: "Front view" },
-  "ev.db.thumb2Alt":    { es: "La camioneta #755 de Don Black Racing vista de frente.", en: "Don Black Racing’s #755 truck seen from the front." },
   "events.none":      { es: "No hay fechas publicadas por ahora", en: "No dates published right now" },
   "events.noneText":  { es: "Estamos preparando la siguiente experiencia. Síguenos en Instagram o Facebook, o escríbenos por WhatsApp para avisarte en cuanto abramos lugares.", en: "We're preparing the next experience. Follow us on Instagram or Facebook, or message us on WhatsApp and we'll let you know as soon as spots open." },
   "events.notify":    { es: "Avísenme del próximo", en: "Notify me of the next one" },
   "events.past":      { es: "Ediciones anteriores", en: "Past editions" },
   "events.pastNote":  { es: "Así se han vivido nuestras experiencias más recientes.", en: "A look at our most recent experiences." },
 
+  "ev.baja.date":     { es: "13 de noviembre de 2026", en: "November 13, 2026" },
+  "ev.baja.title":    { es: "Don Black Racing #755 en la Baja 1000", en: "Don Black Racing #755 at the Baja 1000" },
+  "ev.baja.text":     { es: "El equipo de La Paz que apoyamos llevó el emblema de REVU 1910 a la 59.ª SCORE Baja 1000 «Cabo to Cabo», en la Clase 7SX de camionetas de producción modificadas.", en: "The La Paz team we support carried the REVU 1910 emblem to the 59th SCORE Baja 1000 “Cabo to Cabo”, in Class 7SX for modified production trucks." },
   "ev.hwNoche.date":  { es: "31 de octubre de 2026", en: "October 31, 2026" },
   "ev.hwNoche.title": { es: "Halloween en el Extraño Mundo de Jack", en: "Halloween in Jack’s Strange World" },
   "ev.hwNoche.text":  { es: "Por una noche la casa se transformó en un rincón extraño, misterioso y encantador, entre tazas, dulces, sombras y disfraces.", en: "For one night the house became a strange, mysterious and charming corner, among cups, sweets, shadows and costumes." },
@@ -782,6 +780,7 @@ function initStorySlider() {
 
 /* --------------------------- Eventos ----------------------------- */
 const EVENTOS = [
+  { key: "baja", img: "images/donblack-1.jpg" },
   { key: "hwNoche", img: "images/evento-halloween-jack.jpg" },
   { key: "hwCata", img: "images/evento-cata-halloween.jpg" },
   { key: "tres", img: "images/evento-cata-tres-colores.jpg" },
@@ -1076,6 +1075,7 @@ function whatsappTexts() {
         greet: `¡Hola ${CONFIG.nombreNegocio}! Quiero reservar una mesa 🫖`,
         name: "Nombre", people: "Personas", date: "Fecha", time: "Hora", notes: "Notas",
         opening: "Abriendo WhatsApp… si no abre, revisa tu bloqueador de ventanas.",
+        evNavidad: `¡Hola ${CONFIG.nombreNegocio}! Quiero apartar mi lugar para la Cata de Navidad del martes 8 de diciembre a las 5:00 PM.`,
         shop: `¡Hola ${CONFIG.nombreNegocio}! Quisiera saber qué tienen disponible en la boutique.`,
       }
     : {
@@ -1083,6 +1083,7 @@ function whatsappTexts() {
         greet: `Hi ${CONFIG.nombreNegocio}! I'd like to book a table 🫖`,
         name: "Name", people: "Guests", date: "Date", time: "Time", notes: "Notes",
         opening: "Opening WhatsApp… if it doesn't open, check your pop-up blocker.",
+        evNavidad: `Hi ${CONFIG.nombreNegocio}! I'd like to reserve a spot for the Christmas Tasting on Tuesday, December 8 at 5:00 PM.`,
         shop: `Hi ${CONFIG.nombreNegocio}! I'd like to know what you have available in the shop.`,
       };
 }
