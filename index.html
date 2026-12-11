@@ -47,7 +47,7 @@
 
   <!-- ?v= sube de número en cada cambio de diseño para que el navegador
        no siga usando la hoja de estilos vieja que tenga guardada -->
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=14" />
 
   <!-- ============ Datos estructurados para Google ============ -->
   <script type="application/ld+json">
@@ -118,27 +118,6 @@
           { "@type": "LocationFeatureSpecification", "name": "Servicio de té y catas", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Repostería artesanal hecha en casa", "value": true }
         ]
-      },
-      {
-        "@type": "Event",
-        "@id": "https://revu1910.com/#cata-navidad-2026",
-        "name": "Cata de Navidad · Una Navidad para saborear",
-        "description": "Una selección de tés cuidadosamente elegidos acompaña una variedad de repostería artesanal preparada en REVU 1910: una experiencia sensorial entre los aromas y sabores de la Navidad.",
-        "image": "https://revu1910.com/images/evento-cata-navidad.jpg",
-        "startDate": "2026-12-08T17:00:00-07:00",
-        "endDate": "2026-12-08T19:00:00-07:00",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "location": { "@id": "https://revu1910.com/#business" },
-        "organizer": { "@id": "https://revu1910.com/#business" },
-        "offers": {
-          "@type": "Offer",
-          "price": "450",
-          "priceCurrency": "MXN",
-          "availability": "https://schema.org/InStock",
-          "url": "https://revu1910.com/#eventos",
-          "validFrom": "2026-11-26T00:00:00-07:00"
-        }
       },
       {
         "@type": "WebSite",
@@ -229,8 +208,8 @@
       <span class="corner corner--br"><svg><use href="#corner-flourish"/></svg></span>
       <span class="corner corner--bl"><svg><use href="#corner-flourish"/></svg></span>
 
-      <!-- ?v=13 obliga al navegador a descartar la versión con fondo blanco -->
-      <img class="hero__seal" src="images/logo-marca.png?v=13" width="300" height="300"
+      <!-- ?v=14 obliga al navegador a descartar la versión con fondo blanco -->
+      <img class="hero__seal" src="images/logo-marca.png?v=14" width="300" height="300"
            alt="Emblema de REVU 1910: una tetera y una taza grabadas en relieve" />
       <p class="hero__eyebrow" data-i18n="hero.eyebrow">Casa de té &amp; café</p>
       <h1 class="hero__title">REVU <span>1910</span></h1>
@@ -412,9 +391,15 @@
     <div class="boutique__grid">
       <div class="boutique__media">
         <figure class="boutique__photo boutique__photo--main">
-          <img src="images/boutique-utensilios.jpg" loading="lazy"
-               alt="Expositor con infusores, cucharillas y coladores de té etiquetados por REVU 1910" />
+          <!-- app.js agrega el resto de las fotos (lista BOUTIQUE) y las va turnando -->
+          <button class="shop-view" id="shopView" type="button" aria-label="Ampliar foto">
+            <img class="is-active" src="images/boutique-utensilios.jpg" loading="lazy"
+                 alt="Expositor con infusores, cucharillas y coladores de té etiquetados por REVU 1910" />
+            <span class="shop-view__zoom" aria-hidden="true">⤢</span>
+            <span class="shop-view__count" id="shopCount" aria-hidden="true"></span>
+          </button>
         </figure>
+        <div class="shop-dots" id="shopDots" role="group" data-i18n-aria="shop.photos" aria-label="Fotos de la boutique"></div>
         <figure class="boutique__photo boutique__photo--alt">
           <img src="images/boutique-tes.jpg" loading="lazy"
                alt="Estantería con latas y cajas de té de la selección de REVU 1910" />
@@ -457,59 +442,13 @@
     </p>
 
     <p class="event-switch__lead" data-i18n-html="events.lead">
-      Este diciembre te esperamos en nuestra <em>Cata de Navidad</em>, y seguimos celebrando
-      la columna de nuestra fundadora en la revista <em>Mujeresaladas</em>.
+      Nuestra fundadora, en la revista <em>Mujeresaladas</em>: conoce su columna «La Hora del Té».
     </p>
 
     <div class="event-switch" id="eventSwitch">
       <div class="event-switch__stage">
 
-        <article class="event-next event-next--live event-slide is-active" id="evPanel-0"
-                 role="tabpanel" aria-labelledby="evTab-0">
-          <div class="event-next__grid">
-            <figure class="event-next__poster">
-              <a href="images/evento-cata-navidad.jpg" target="_blank" rel="noopener"
-                 data-i18n-aria="events.poster" aria-label="Ver el cartel completo">
-                <img src="images/evento-cata-navidad.jpg" width="900" height="1350" loading="lazy"
-                     data-i18n-alt="ev.xmas.alt"
-                     alt="Cartel de la Cata de Té de Navidad de REVU 1910: martes 8 de diciembre de 2026 a las 5:00 PM, $450 por persona" />
-              </a>
-            </figure>
-
-            <div class="event-next__info">
-              <p class="event-next__kicker" data-i18n="ev.xmas.kicker">Una Navidad para saborear</p>
-              <h3 class="event-next__title" data-i18n="ev.xmas.title">Cata de Navidad</h3>
-              <div class="event-next__text" data-i18n-html="ev.xmas.text">
-                <p>¡Vive la Navidad en REVU 1910! Los Cascanueces te dan la bienvenida, los adornos navideños, el aroma de los postres recién horneados y, por supuesto, una buena taza de té.</p>
-                <p>Una selección de tés cuidadosamente elegidos acompañará una deliciosa variedad de repostería artesanal preparada en REVU 1910.</p>
-                <p>Una experiencia sensorial donde cada taza encuentra su compañero perfecto entre los dulces aromas y sabores de la Navidad.</p>
-              </div>
-              <dl class="event-next__specs">
-                <div>
-                  <dt data-i18n="ev.next.dateLabel">Fecha</dt>
-                  <dd data-i18n="ev.xmas.date">Martes 8 de diciembre de 2026</dd>
-                </div>
-                <div>
-                  <dt data-i18n="ev.next.timeLabel">Hora</dt>
-                  <dd>5:00 PM</dd>
-                </div>
-                <div>
-                  <dt data-i18n="ev.next.priceLabel">Costo</dt>
-                  <dd data-i18n="ev.xmas.price">$450 por persona</dd>
-                </div>
-              </dl>
-              <div class="event-next__actions">
-                <a class="btn btn--gold" data-ev-msg="evNavidad" target="_blank" rel="noopener"
-                   href="#reservar" data-i18n="ev.next.cta">Apartar mi lugar</a>
-                <a class="btn btn--ghost" data-ig href="#" target="_blank" rel="noopener">Instagram</a>
-              </div>
-              <p class="event-next__limited" data-i18n="ev.next.limited">Cupo limitado · previa reservación</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="event-next event-next--live event-slide" id="evPanel-1"
-                 role="tabpanel" aria-labelledby="evTab-1">
+        <article class="event-next event-next--live event-slide is-active">
           <div class="event-next__grid">
             <figure class="event-next__poster">
               <a href="images/prensa-mujeresaladas-136.webp" target="_blank" rel="noopener"
@@ -564,23 +503,6 @@
           </div>
         </article>
 
-      </div>
-
-      <div class="event-switch__nav">
-        <div class="event-switch__tabs" role="tablist"
-             data-i18n-aria="events.tablist" aria-label="Los dos anuncios de diciembre">
-          <button class="event-tab is-active" type="button" role="tab" id="evTab-0"
-                  aria-controls="evPanel-0" aria-selected="true" data-slide="0">
-            <span class="event-tab__text" data-i18n="ev.xmas.tab">8 dic · Cata</span>
-            <span class="event-tab__fill" aria-hidden="true"></span>
-          </button>
-          <button class="event-tab" type="button" role="tab" id="evTab-1"
-                  aria-controls="evPanel-1" aria-selected="false" tabindex="-1" data-slide="1">
-            <span class="event-tab__text" data-i18n="ev.press.tab">En la prensa</span>
-            <span class="event-tab__fill" aria-hidden="true"></span>
-          </button>
-        </div>
-        <p class="event-switch__count" aria-hidden="true"><span id="evCount">1</span> / 2</p>
       </div>
     </div>
 
@@ -649,7 +571,7 @@
       </div>
 
       <aside class="reservar__aside">
-        <img class="aside__seal" src="images/logo-marca.png?v=13" width="300" height="300"
+        <img class="aside__seal" src="images/logo-marca.png?v=14" width="300" height="300"
              alt="Emblema de REVU 1910: una tetera y una taza grabadas en relieve" />
         <h3 data-i18n="footer.tag">Casa de té &amp; café</h3>
         <div class="aside__block">
@@ -751,6 +673,6 @@
     <span data-i18n="nav.reserve">Reservar</span>
   </a>
 
-  <script src="app.js?v=13"></script>
+  <script src="app.js?v=14"></script>
 </body>
 </html>

@@ -18,7 +18,7 @@ comprimir** se conservan en `originales/`, que no se sube a GitHub (está en
 | `especialidad-te.jpg` | IMG_3006 | Tés del mundo (sirviendo de la tetera) |
 | `especialidad-postres.jpg` | IMG_2997 | Repostería artesanal (tartaletas) |
 
-### Galería (14 fotos, en este orden)
+### Galería (18 fotos, en este orden)
 | Archivo | Origen | Etiqueta |
 |---|---|---|
 | `galeria-fachada.jpg` | IMG_0635 | La fachada |
@@ -26,11 +26,14 @@ comprimir** se conservan en `originales/`, que no se sube a GitHub (está en
 | `galeria-teteras.jpg` | IMG_5676 | Las teteras |
 | `galeria-charola.jpg` | IMG_2715 | Servicio de té |
 | `galeria-panini.jpg` | IMG_2922 | Paninis |
-| `galeria-macarons.jpg` | IMG_3013 | Macarrones |
-| `galeria-frappe.jpg` | IMG_3016 | Frappés |
+| `galeria-chocolate.jpg` | Chocolate | Chocolate caliente *(invierno)* |
+| `galeria-frappe-frutos-rojos.jpg` | Frappe de Frutos rojos | Frappé de frutos rojos *(invierno)* |
+| `galeria-galleta-jengibre.jpg` | Galleta… muñeco de jengibre | Galleta de jengibre *(invierno)* |
+| `galeria-macarons-navidad.jpg` | Macarrones | Macarrones *(invierno)* |
+| `galeria-muffin-platano-chocolate.jpg` | Muffin de Platano Chocolate | Chocolate y plátano *(invierno)* |
+| `galeria-muffins-invierno.jpg` | Muffin manzana canela y red velvet… | Manzana y red velvet *(invierno)* |
 | `galeria-helado.jpg` | helado | Ice Mess |
 | `galeria-cheesecake.jpg` | — | Cheesecake |
-| `galeria-tarta.jpg` | IMG_2994 | Tartas |
 | `galeria-torre.jpg` | IMG_0746 | La torre |
 | `galeria-letrero.jpg` | IMG_5675 | El letrero |
 | `galeria-jardin.jpg` | IMG_6974 | El jardín |
@@ -40,8 +43,15 @@ comprimir** se conservan en `originales/`, que no se sube a GitHub (está en
 ### Boutique
 | Archivo | Origen | Uso |
 |---|---|---|
-| `boutique-utensilios.jpg` | utencilios para té | Foto principal (expositor de accesorios) |
+| `boutique-utensilios.jpg` | utencilios para té | Foto principal, turno 1 (expositor de accesorios) |
+| `boutique-tes-ingleses.jpg` | Tienda01 | Foto principal, turno 2 |
+| `boutique-juego-cascanueces.jpg` | Tienda02 | Foto principal, turno 3 |
+| `boutique-latas-autobus.jpg` | Tienda03 | Foto principal, turno 4 |
+| `boutique-estuche-cardenales.jpg` | Tienda04 | Foto principal, turno 5 |
+| `boutique-latas-hogwarts.jpg` | Tienda05 | Foto principal, turno 6 |
 | `boutique-tes.jpg` | recorte de `hero.jpg` | Foto secundaria (estantería de tés) |
+
+La foto principal cambia cada 4 segundos; la lista está en `BOUTIQUE`, en `app.js`.
 
 ### Noticias (el bloque que se turna solo en "Talleres & catas")
 Cada noticia lleva una imagen principal en formato 4:5 y dos miniaturas 3:2
@@ -63,6 +73,8 @@ puro texto y recomprimirlas sólo las ensuciaría.
 ### Eventos (ediciones anteriores)
 | Archivo | Origen | Evento |
 |---|---|---|
+| `evento-cata-navidad.jpg` | cartel de la Cata de Navidad | Cata de Navidad (8 dic 2026) |
+| `donblack-1.jpg` | Don Black01 | Baja 1000 (13 nov 2026) |
 | `evento-halloween-jack.jpg` | Revú 1910 Halloween en el Mundo de Jack | Noche de Halloween (31 oct 2026) |
 | `evento-cata-halloween.jpg` | Halloween Tea Invitation | Cata de Té Halloween (27 oct 2026) |
 | `evento-cata-tres-colores.jpg` | INVITACION CATA | Cata Tres Colores (22 sep 2026) |
@@ -71,6 +83,9 @@ puro texto y recomprimirlas sólo las ensuciaría.
 | `evento-catas.jpg` | IMG_3012 | Catas mensuales |
 
 ### Sin usar por ahora
+`galeria-macarons.jpg`, `galeria-frappe.jpg` y `galeria-tarta.jpg` son las de
+**otoño**: se guardan para la próxima temporada.
+
 `evento-temporada.jpg` (IMG_3001) y `galeria-navidad.jpg` (IMG_9966) quedan
 listas por si quieren rotarlas en la galería o en un evento nuevo.
 

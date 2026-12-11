@@ -205,33 +205,23 @@ const I18N = {
   },
   "shop.cta":         { es: "Preguntar por WhatsApp", en: "Ask on WhatsApp" },
   "shop.cta2":        { es: "Cómo llegar", en: "Find us" },
+  "shop.photos":      { es: "Fotos de la boutique", en: "Shop photos" },
+  "shop.zoom":        { es: "Ampliar foto", en: "Enlarge photo" },
+  "shop.photo":       { es: "Foto", en: "Photo" },
 
   /* ----- Eventos ----- */
   "events.title":     { es: "Talleres & catas", en: "Workshops & tastings" },
   "events.intro":     { es: "Cada cierto tiempo abrimos la casa para catas, talleres y experiencias sensoriales alrededor del té y el café.", en: "Every so often we open the house for tastings, workshops and sensory experiences around tea and coffee." },
   "events.upcoming":  { es: "Próximo evento", en: "Next event" },
   "events.poster":    { es: "Ver el cartel completo", en: "See the full poster" },
-  "events.lead":      { es: "Este diciembre te esperamos en nuestra <em>Cata de Navidad</em>, y seguimos celebrando la columna de nuestra fundadora en la revista <em>Mujeresaladas</em>.", en: "This December we look forward to seeing you at our <em>Christmas Tasting</em>, and we’re still celebrating our founder’s column in <em>Mujeresaladas</em> magazine." },
-  "events.tablist":   { es: "Los dos anuncios de diciembre", en: "This December’s two announcements" },
+  "events.lead":      { es: "Nuestra fundadora, en la revista <em>Mujeresaladas</em>: conoce su columna «La Hora del Té».", en: "Our founder in <em>Mujeresaladas</em> magazine: discover her column, “La Hora del Té”." },
   "ev.next.dateLabel":{ es: "Fecha", en: "Date" },
   "ev.next.timeLabel":{ es: "Hora", en: "Time" },
   "ev.next.priceLabel":{ es: "Costo", en: "Price" },
   "ev.next.cta":      { es: "Apartar mi lugar", en: "Reserve my spot" },
   "ev.next.limited":  { es: "Cupo limitado · previa reservación", en: "Limited seats · by reservation" },
 
-  // Anuncio 1: Cata de Navidad (8 de diciembre de 2026)
-  "ev.xmas.tab":      { es: "8 dic · Cata", en: "Dec 8 · Tasting" },
-  "ev.xmas.kicker":   { es: "Una Navidad para saborear", en: "A Christmas to savor" },
-  "ev.xmas.title":    { es: "Cata de Navidad", en: "Christmas Tasting" },
-  "ev.xmas.text":     {
-    es: "<p>¡Vive la Navidad en REVU 1910! Los Cascanueces te dan la bienvenida, los adornos navideños, el aroma de los postres recién horneados y, por supuesto, una buena taza de té.</p><p>Una selección de tés cuidadosamente elegidos acompañará una deliciosa variedad de repostería artesanal preparada en REVU 1910.</p><p>Una experiencia sensorial donde cada taza encuentra su compañero perfecto entre los dulces aromas y sabores de la Navidad.</p>",
-    en: "<p>Celebrate Christmas at REVU 1910! The Nutcrackers welcome you, along with the holiday decorations, the scent of freshly baked desserts and, of course, a good cup of tea.</p><p>A carefully chosen selection of teas will be paired with a delightful variety of artisan pastries made at REVU 1910.</p><p>A sensory experience where every cup finds its perfect match among the sweet aromas and flavors of Christmas.</p>",
-  },
-  "ev.xmas.date":     { es: "Martes 8 de diciembre de 2026", en: "Tuesday, December 8, 2026" },
-  "ev.xmas.price":    { es: "$450 por persona", en: "$450 per person" },
-  "ev.xmas.alt":      { es: "Cartel de la Cata de Té de Navidad de REVU 1910: martes 8 de diciembre de 2026 a las 5:00 PM, $450 por persona", en: "Poster for REVU 1910’s Christmas Tea Tasting: Tuesday, December 8, 2026 at 5:00 PM, $450 per person" },
-
-  // Anuncio 2: la columna de Graciela en la revista Mujeresaladas (nov. 2026)
+  // Anuncio: la columna de Graciela en la revista Mujeresaladas (nov. 2026)
   "ev.press.tab":       { es: "En la prensa", en: "In the press" },
   "ev.press.kicker":    { es: "En la prensa · Mujeresaladas n.º 32", en: "In the press · Mujeresaladas No. 32" },
   "ev.press.title":     { es: "La primera Casa de Té de La Paz, en la revista Mujeresaladas", en: "La Paz’s first Tea House, featured in Mujeresaladas magazine" },
@@ -254,6 +244,10 @@ const I18N = {
   "events.notify":    { es: "Avísenme del próximo", en: "Notify me of the next one" },
   "events.past":      { es: "Ediciones anteriores", en: "Past editions" },
   "events.pastNote":  { es: "Así se han vivido nuestras experiencias más recientes.", en: "A look at our most recent experiences." },
+
+  "ev.xmas.date":     { es: "8 de diciembre de 2026", en: "December 8, 2026" },
+  "ev.xmas.title":    { es: "Cata de Navidad", en: "Christmas Tasting" },
+  "ev.xmas.text":     { es: "Una Navidad para saborear: una selección de tés acompañada de repostería artesanal de la casa, entre cascanueces y adornos navideños.", en: "A Christmas to savor: a selection of teas paired with our house-made pastries, among nutcrackers and Christmas ornaments." },
 
   "ev.baja.date":     { es: "13 de noviembre de 2026", en: "November 13, 2026" },
   "ev.baja.title":    { es: "Don Black Racing #755 en la Baja 1000", en: "Don Black Racing #755 at the Baja 1000" },
@@ -780,6 +774,7 @@ function initStorySlider() {
 
 /* --------------------------- Eventos ----------------------------- */
 const EVENTOS = [
+  { key: "xmas", img: "images/evento-cata-navidad.jpg" },
   { key: "baja", img: "images/donblack-1.jpg" },
   { key: "hwNoche", img: "images/evento-halloween-jack.jpg" },
   { key: "hwCata", img: "images/evento-cata-halloween.jpg" },
@@ -938,11 +933,15 @@ const GALERIA = [
   { src: "images/galeria-teteras.jpg", alt: { es: "Teteras de porcelana floral de la colección familiar", en: "Floral porcelain teapots from the family collection" }, etiqueta: { es: "Las teteras", en: "The teapots" } },
   { src: "images/galeria-charola.jpg", alt: { es: "Charola de tres pisos con bocadillos dulces y salados", en: "Three-tier stand with sweet and savory bites" }, etiqueta: { es: "Servicio de té", en: "Tea service" } },
   { src: "images/galeria-panini.jpg", alt: { es: "Panini artesanal recién prensado", en: "Freshly pressed artisan panini" }, etiqueta: { es: "Paninis", en: "Paninis" } },
-  { src: "images/galeria-macarons.jpg", alt: { es: "Macarrones de temporada sobre plato de porcelana", en: "Seasonal macarons on a porcelain plate" }, etiqueta: { es: "Macarrones", en: "Macarons" } },
-  { src: "images/galeria-frappe.jpg", alt: { es: "Frappé coronado con crema batida", en: "Frappé topped with whipped cream" }, etiqueta: { es: "Frappés", en: "Frappés" } },
+  // --- Carta de invierno. "pos" baja o sube el recorte de la miniatura ---
+  { src: "images/galeria-chocolate.jpg", pos: "50% 64%", alt: { es: "Chocolate caliente en una taza con un soldadito inglés, frente al árbol de Navidad", en: "Hot chocolate in a toy-soldier mug in front of the Christmas tree" }, etiqueta: { es: "Chocolate caliente", en: "Hot chocolate" } },
+  { src: "images/galeria-frappe-frutos-rojos.jpg", pos: "50% 67%", alt: { es: "Frappé de frutos rojos con crema, fresas y zarzamoras en una copa roja con cinturón de Santa", en: "Berry frappé with cream, strawberries and blackberries in a red Santa-belt glass" }, etiqueta: { es: "Frappé de frutos rojos", en: "Berry frappé" } },
+  { src: "images/galeria-galleta-jengibre.jpg", pos: "50% 64%", alt: { es: "Galleta en forma de muñeco de jengibre en un plato con cascanueces", en: "Gingerbread man cookie on a nutcracker plate" }, etiqueta: { es: "Galleta de jengibre", en: "Gingerbread cookie" } },
+  { src: "images/galeria-macarons-navidad.jpg", pos: "50% 36%", alt: { es: "Macarrones navideños, uno rojo y uno dorado, con chispas de colores", en: "Christmas macarons, one red and one gold, with colored sprinkles" }, etiqueta: { es: "Macarrones", en: "Macarons" } },
+  { src: "images/galeria-muffin-platano-chocolate.jpg", pos: "50% 58%", alt: { es: "Muffin de plátano y chocolate con chispas de chocolate", en: "Banana-chocolate muffin with chocolate chips" }, etiqueta: { es: "Chocolate y plátano", en: "Chocolate & banana" } },
+  { src: "images/galeria-muffins-invierno.jpg", pos: "50% 54%", alt: { es: "Muffin de manzana y canela junto a un muffin red velvet relleno de cheesecake", en: "Apple cinnamon muffin next to a red velvet muffin filled with cheesecake" }, etiqueta: { es: "Manzana y red velvet", en: "Apple & red velvet" } },
   { src: "images/galeria-helado.jpg", alt: { es: "Ice Mess servido en taza floral con cuchara de porcelana", en: "Ice Mess served in a floral cup with a porcelain spoon" }, etiqueta: "Ice Mess" },
   { src: "images/galeria-cheesecake.jpg", alt: { es: "Cheesecake de fresa con crema", en: "Strawberry cheesecake with cream" }, etiqueta: { es: "Cheesecake", en: "Cheesecake" } },
-  { src: "images/galeria-tarta.jpg", alt: { es: "Cheesecake de temporada con crema y coulis de calabaza", en: "Seasonal cheesecake with cream and pumpkin coulis" }, etiqueta: { es: "Cheesecake de temporada", en: "Seasonal cheesecake" } },
   { src: "images/galeria-torre.jpg", alt: { es: "Torre de bocadillos entre luces cálidas", en: "Tiered stand of bites among warm lights" }, etiqueta: { es: "La torre", en: "The tower" } },
   { src: "images/galeria-letrero.jpg", alt: { es: "Letrero colgante Casa de Té y Café REVU 1910", en: "Hanging sign: REVU 1910 Tea & Coffee House" }, etiqueta: { es: "El letrero", en: "The sign" } },
   { src: "images/galeria-jardin.jpg", alt: { es: "Escultura de tazas apiladas con el número 1910 en el jardín", en: "Stacked teacup sculpture with the number 1910 in the garden" }, etiqueta: { es: "El jardín", en: "The garden" } },
@@ -956,7 +955,7 @@ function renderGaleria() {
   cont.innerHTML = GALERIA.map((g, i) => `
     <figure class="gallery__item">
       <button class="gallery__btn" type="button" data-index="${i}" aria-label="${tr(g.etiqueta)}">
-        <img src="${g.src}" alt="${tr(g.alt)}" loading="lazy"
+        <img src="${g.src}" alt="${tr(g.alt)}" loading="lazy"${g.pos ? ` style="object-position:${g.pos}"` : ""}
              onerror="this.style.display='none';this.nextElementSibling.style.display='grid';" />
         <span class="gallery__ph" style="display:none">✦ ${tr(g.etiqueta)}</span>
       </button>
@@ -968,13 +967,19 @@ function renderGaleria() {
 }
 
 /* ------------------ Visor de galería (lightbox) ------------------ */
+// El mismo visor sirve a la galería y a la boutique: "lbFotos" es la lista que
+// recorre en ese momento y "lbAlCerrar" avisa en qué foto se quedó el visitante.
 let lbIndex = 0;
 let lbLastFocus = null;
+let lbFotos = GALERIA;
+let lbAlCerrar = null;
 
-function lbOpen(i) {
+function lbOpen(i, fotos = GALERIA, alCerrar = null) {
   const box = $("#lightbox");
   if (!box) return;
   lbLastFocus = document.activeElement;
+  lbFotos = fotos;
+  lbAlCerrar = alCerrar;
   lbIndex = i;
   lbShow();
   box.classList.add("is-open");
@@ -990,21 +995,23 @@ function lbClose() {
   box.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
   lbLastFocus?.focus();
+  lbAlCerrar?.(lbIndex);
+  lbAlCerrar = null;
 }
 
 function lbShow() {
-  const g = GALERIA[lbIndex];
+  const g = lbFotos[lbIndex];
   if (!g) return;
   const img = $("#lbImage");
   const cap = $("#lbCaption");
   const cnt = $("#lbCounter");
   if (img) { img.src = g.src; img.alt = tr(g.alt); }
   if (cap) cap.textContent = tr(g.etiqueta);
-  if (cnt) cnt.textContent = `${lbIndex + 1} / ${GALERIA.length}`;
+  if (cnt) cnt.textContent = `${lbIndex + 1} / ${lbFotos.length}`;
 }
 
 function lbMove(step) {
-  lbIndex = (lbIndex + step + GALERIA.length) % GALERIA.length;
+  lbIndex = (lbIndex + step + lbFotos.length) % lbFotos.length;
   lbShow();
 }
 
@@ -1041,6 +1048,112 @@ function initLightbox() {
   }, { passive: true });
 }
 
+/* --------------- Boutique: fotos que se turnan solas -------------- */
+const BOUTIQUE = [
+  { src: "images/boutique-utensilios.jpg", alt: { es: "Expositor con infusores, cucharillas y coladores de té etiquetados por REVU 1910", en: "Display of tea infusers, spoons and strainers labelled by REVU 1910" }, etiqueta: { es: "Infusores y cucharillas", en: "Infusers & spoons" } },
+  { src: "images/boutique-tes-ingleses.jpg", alt: { es: "Latas azules de té inglés New English Teas junto a una tetera y una taza de porcelana", en: "Blue New English Teas tins beside a porcelain teapot and cup" }, etiqueta: { es: "Tés ingleses", en: "English teas" } },
+  { src: "images/boutique-juego-cascanueces.jpg", alt: { es: "Estuche rosa con tetera y dos tazas decoradas con cascanueces", en: "Pink gift box with a teapot and two cups decorated with nutcrackers" }, etiqueta: { es: "Juego de té Cascanueces", en: "Nutcracker tea set" } },
+  { src: "images/boutique-latas-autobus.jpg", alt: { es: "Latas de té inglés en forma de autobús rojo de Londres, entre un soldadito y una tetera", en: "English tea tins shaped like red London buses, between a toy soldier and a teapot" }, etiqueta: { es: "Latas de Londres", en: "London tins" } },
+  { src: "images/boutique-estuche-cardenales.jpg", alt: { es: "Estuche de regalo con vajilla de cardenales y acebo, atado con un moño rojo", en: "Gift box of cardinal-and-holly china tied with a red bow" }, etiqueta: { es: "Estuche de regalo", en: "Gift box" } },
+  { src: "images/boutique-latas-hogwarts.jpg", alt: { es: "Cuatro latas de té de Harry Potter, una por cada casa de Hogwarts", en: "Four Harry Potter tea tins, one for each Hogwarts house" }, etiqueta: { es: "Latas de Harry Potter", en: "Harry Potter tins" } },
+];
+
+/** Alts y etiquetas de las fotos de la boutique en el idioma activo. */
+function renderBoutique() {
+  const vista = $("#shopView");
+  if (!vista) return;
+  $$("img", vista).forEach((img, n) => { img.alt = tr(BOUTIQUE[n].alt); });
+  $$(".shop-dot").forEach((b, n) => {
+    b.setAttribute("aria-label", `${t("shop.photo")} ${n + 1}: ${tr(BOUTIQUE[n].etiqueta)}`);
+  });
+  const n = $$("img", vista).findIndex((img) => img.classList.contains("is-active"));
+  vista.setAttribute("aria-label", `${t("shop.zoom")}: ${tr(BOUTIQUE[Math.max(0, n)].etiqueta)}`);
+}
+
+function initBoutique() {
+  const vista = $("#shopView");
+  const puntos = $("#shopDots");
+  const contador = $("#shopCount");
+  if (!vista || !puntos) return;
+
+  // La primera foto ya viene en el HTML; aquí se agregan las demás
+  const primera = $("img", vista);
+  let ultima = primera;
+  BOUTIQUE.slice(1).forEach((f) => {
+    const img = new Image();
+    img.loading = "lazy";
+    img.src = f.src;
+    ultima.after(img);
+    ultima = img;
+  });
+  const fotos = $$("img", vista);
+
+  puntos.innerHTML = BOUTIQUE.map(() => '<button class="shop-dot" type="button"></button>').join("");
+  const botones = $$(".shop-dot", puntos);
+
+  const TURNO = 4000;
+  const sinMovimiento = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  let actual = 0;
+  let reloj = null;
+  let aLaVista = !("IntersectionObserver" in window);
+  let encima = false;    // puntero sobre la foto
+  let ampliada = false;  // visor abierto
+
+  function programar(ms = TURNO) {
+    clearTimeout(reloj);
+    reloj = null;
+    if (sinMovimiento || !aLaVista || encima || ampliada) return;
+    reloj = setTimeout(() => {
+      const sig = (actual + 1) % fotos.length;
+      // Con internet lento, espera a que la siguiente termine de cargar
+      if (!fotos[sig].complete) programar(400);
+      else mostrar(sig);
+    }, ms);
+  }
+
+  function mostrar(i) {
+    actual = i;
+    fotos.forEach((f, n) => f.classList.toggle("is-active", n === actual));
+    botones.forEach((b, n) => {
+      b.classList.toggle("is-active", n === actual);
+      b.setAttribute("aria-current", n === actual ? "true" : "false");
+    });
+    if (contador) contador.textContent = `${actual + 1} / ${fotos.length}`;
+    vista.setAttribute("aria-label", `${t("shop.zoom")}: ${tr(BOUTIQUE[actual].etiqueta)}`);
+    programar();
+  }
+
+  vista.addEventListener("click", () => {
+    ampliada = true;
+    clearTimeout(reloj);
+    // Al cerrar el visor, la boutique sigue desde la foto que se estaba viendo
+    lbOpen(actual, BOUTIQUE, (i) => { ampliada = false; mostrar(i); });
+  });
+
+  botones.forEach((b, n) => b.addEventListener("click", () => mostrar(n)));
+
+  // Sólo con mouse: en pantallas táctiles el "encima" se queda pegado
+  vista.addEventListener("pointerenter", (e) => {
+    if (e.pointerType !== "mouse") return;
+    encima = true;
+    programar();
+  });
+  vista.addEventListener("pointerleave", (e) => {
+    if (e.pointerType !== "mouse") return;
+    encima = false;
+    programar();
+  });
+
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver((ents) => {
+      aLaVista = ents[ents.length - 1].isIntersecting;
+      programar();
+    }, { threshold: 0.15 }).observe(vista);
+  }
+
+  mostrar(0);
+}
+
 /* -------------------- Selector de hora (12h) --------------------- */
 /** Formatea una hora 24h (h, m) a texto de 12 horas: "4:30 PM". */
 function to12h(h, m) {
@@ -1075,7 +1188,6 @@ function whatsappTexts() {
         greet: `¡Hola ${CONFIG.nombreNegocio}! Quiero reservar una mesa 🫖`,
         name: "Nombre", people: "Personas", date: "Fecha", time: "Hora", notes: "Notas",
         opening: "Abriendo WhatsApp… si no abre, revisa tu bloqueador de ventanas.",
-        evNavidad: `¡Hola ${CONFIG.nombreNegocio}! Quiero apartar mi lugar para la Cata de Navidad del martes 8 de diciembre a las 5:00 PM.`,
         shop: `¡Hola ${CONFIG.nombreNegocio}! Quisiera saber qué tienen disponible en la boutique.`,
       }
     : {
@@ -1083,7 +1195,6 @@ function whatsappTexts() {
         greet: `Hi ${CONFIG.nombreNegocio}! I'd like to book a table 🫖`,
         name: "Name", people: "Guests", date: "Date", time: "Time", notes: "Notes",
         opening: "Opening WhatsApp… if it doesn't open, check your pop-up blocker.",
-        evNavidad: `Hi ${CONFIG.nombreNegocio}! I'd like to reserve a spot for the Christmas Tasting on Tuesday, December 8 at 5:00 PM.`,
         shop: `Hi ${CONFIG.nombreNegocio}! I'd like to know what you have available in the shop.`,
       };
 }
@@ -1187,6 +1298,7 @@ function applyLang(lang) {
   // Contenido dinámico
   renderMenu();
   renderGaleria();
+  renderBoutique();
   renderEventos();
   renderHoras();
   refreshWaLinks();
@@ -1253,6 +1365,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initReserva();
   initContacto();
   initLightbox();
+  initBoutique();
   initStorySlider();
   initEventSwitch();
   initUI();

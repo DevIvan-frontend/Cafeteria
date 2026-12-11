@@ -1228,10 +1228,93 @@ code { background: var(--crema-2); padding: .05em .45em; border-radius: 4px; fon
 }
 .boutique__photo img { width: 100%; height: 100%; object-fit: cover; border: 1px solid var(--linea); }
 .boutique__photo--main {
-  width: min(78%, 380px);
-  aspect-ratio: 3 / 4;
+  /* 9:10 deja ver casi enteras tanto las fotos verticales como las apaisadas */
+  width: min(84%, 420px);
+  aspect-ratio: 9 / 10;
   transform: rotate(-1.4deg);
 }
+
+/* Las fotos se apilan y se funden; tocar abre el visor */
+.shop-view {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+.shop-view:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; }
+.shop-view img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0s linear .9s;  /* la saliente espera debajo a que la nueva la cubra */
+}
+.shop-view img.is-active {
+  z-index: 1;
+  opacity: 1;
+  transition: opacity .9s ease;
+}
+.shop-view__zoom,
+.shop-view__count {
+  position: absolute;
+  z-index: 2;
+  background: rgba(32, 18, 9, .72);
+  color: var(--oro-cl);
+  pointer-events: none;
+}
+.shop-view__zoom {
+  top: .6rem; right: .6rem;
+  width: 2.1rem; height: 2.1rem;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  font-size: 1rem;
+  transition: transform .2s ease;
+}
+.shop-view:hover .shop-view__zoom { transform: scale(1.12); }
+.shop-view__count {
+  left: .6rem; bottom: .6rem;
+  padding: .22rem .6rem;
+  border-radius: 999px;
+  font-family: var(--grabado);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+/* Puntos: bajo la foto principal, a la izquierda de la secundaria */
+.shop-dots {
+  position: absolute;
+  left: 0;
+  bottom: clamp(0rem, 2vw, 1.4rem);
+  z-index: 1;
+  display: flex;
+  width: 46%;
+}
+.shop-dot {
+  flex: 0 1 24px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.shop-dot::before {
+  content: "";
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  border: 1px solid var(--verdigris-dk);
+  transition: background .25s ease, transform .25s ease;
+}
+.shop-dot:hover::before { background: var(--menta); }
+.shop-dot.is-active::before { background: var(--verdigris-dk); transform: scale(1.25); }
+.shop-dot:focus-visible { outline: 2px solid var(--oro); outline-offset: -2px; }
 .boutique__photo--alt {
   position: absolute;
   right: 0;
@@ -1242,7 +1325,7 @@ code { background: var(--crema-2); padding: .05em .45em; border-radius: 4px; fon
   border-color: var(--linea-menta);
 }
 @media (max-width: 560px) {
-  .boutique__photo--main { width: 84%; }
+  .boutique__photo--main { width: 92%; }
   .boutique__photo--alt { width: 54%; }
 }
 
